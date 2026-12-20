@@ -95,7 +95,7 @@ export default function Page() {
       <nav className={'side' + (menu ? ' open' : '')} aria-label="Main menu">
         <div className="brand">
           <Droplets size={26} />
-          <h1>Spiced Vinegar<small>Consignment tracker</small></h1>
+          <h1>Product Reseller<small>Inventory Tracker</small></h1>
           <button className="icon close" aria-label="Close menu" onClick={() => setMenu(false)}><X size={20} /></button>
         </div>
         {TABS.map(([t, Icon]) => (

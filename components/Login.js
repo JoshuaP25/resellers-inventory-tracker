@@ -16,7 +16,7 @@ export function Login({ signIn }) {
   return (
     <div className="auth">
       <form className="card" onSubmit={submit}>
-        <div className="authbrand"><Droplets size={28} /><h1>Spiced Vinegar<small>Consignment tracker</small></h1></div>
+        <div className="authbrand"><Droplets size={28} /><h1>Product Reseller<small>Inventory Tracker</small></h1></div>
         <label>Email<input type="email" autoComplete="email" required value={email} onChange={(e) => setEmail(e.target.value)} /></label>
         <label>Password<input type="password" autoComplete="current-password" required value={pw} onChange={(e) => setPw(e.target.value)} /></label>
         {err && <p className="warn">{err}</p>}

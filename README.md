@@ -1,4 +1,4 @@
-# Spiced Vinegar Tracker
+# Reseller Inventory Tracker
 
 Next.js app. Data is stored online in Supabase (Postgres), behind a login, so it is the same on every device.
 
